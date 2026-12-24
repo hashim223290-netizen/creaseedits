@@ -1,0 +1,5 @@
+Options -Indexes
+DirectoryIndex index.php index.html
+<FilesMatch "^(database\.sql|README-HOSTINGER\.txt)$">
+  Require all denied
+</FilesMatch>
